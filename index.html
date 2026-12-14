@@ -4,8 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vulcan Partners | Angel Investor</title>
-    <meta name="description" content="국내 초기 기업 엔젤 투자 및 보유 중인 중국 현지 제조 법인 네트워크를 바탕으로 현실적인 성장 접점을 연결하는 벌칸 파트너스">
+    <title>Vulcan Partners | Independent Angel Investor</title>
+    <meta name="description"
+        content="명확한 문제 해결력과 실행력을 갖춘 초기 기업에 개인 자본을 투자하고, 중국 현지 인프라와 네트워크를 포트폴리오의 실질적 자산으로 연결하는 독립 엔젤 투자자 벌칸 파트너스(Vulcan Partners)">
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
@@ -15,22 +16,63 @@
     <meta property="og:url" content="https://vulcan.co.kr/">
     <meta property="og:title" content="Vulcan Partners">
     <meta property="og:description"
-        content="We Forge. You Conquer. — Angel Investor & China Manufacturing Bridge (Busan · Shanghai)">
+        content="We Forge. You Conquer. — Independent Angel Investor · China Infrastructure & Value-Up (Busan · Shanghai)">
     <meta property="og:image" content="https://vulcan.co.kr/assets/img/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://vulcan.co.kr/assets/img/og-image.png">
 
-    <!-- Fonts -->
+    <!-- Fonts (Non-blocking load: preserves exact design & prevents render delay in Mainland China) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
-        rel="stylesheet">
+        rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Montserrat:wght@400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+            rel="stylesheet">
+    </noscript>
 
-    <!-- Cache Busting (?v=2.3) -->
-    <link rel="stylesheet" href="assets/css/style.css?v=2.3">
+    <!-- Cache Busting (?v=2.4) -->
+    <link rel="stylesheet" href="assets/css/style.css?v=2.4">
+
+    <!-- Portfolio Group Layout (uses existing style.css variables) -->
+    <style>
+        .portfolio-group+.portfolio-group {
+            margin-top: 3rem;
+        }
+
+        .portfolio-group-title {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--gold);
+            padding-bottom: 0.85rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .portfolio-group-count {
+            color: var(--text-muted);
+            font-weight: 500;
+            letter-spacing: 0.08em;
+        }
+
+        .company-card.is-static {
+            cursor: default;
+        }
+
+        .company-card.is-static:hover {
+            transform: none;
+        }
+    </style>
 </head>
 
 <body>
@@ -58,8 +100,9 @@
                     <p class="eyebrow fade-in-up">Independent Angel Investor &amp; Founder</p>
                     <h1 class="fade-in-up">We Forge.<br>You Conquer.</h1>
                     <p class="sub-copy fade-in-up" style="transition-delay: 0.12s;">
-                        Vulcan Partners는 국내 유망 초기 기업에 개인 자본을 투자하는 <strong>엔젤 투자자(Angel Investor)</strong>의 공식 창구입니다.
-                        중국 현지 제조 법인의 지분을 보유한 주주로서, 향후 중국 생산이나 현지 진출이 필요한 파트너에게 검증된 현장 접점과 현실적인 실무 조언을 함께 연결합니다.
+                        Vulcan Partners는 명확한 문제 해결력과 실행력을 갖춘 초기 기업에 개인 자본을 투자하는 <strong>독립 엔젤 투자자(Independent Angel
+                            Investor)</strong>의 공식 창구입니다.
+                        부산과 상하이를 기반으로 창업팀과 깊은 신뢰를 쌓으며, 초기 단계부터 장기적인 동반 성장을 지향합니다.
                     </p>
                     <div class="hero-actions fade-in-up" style="transition-delay: 0.2s;">
                         <a href="#contact" class="btn-primary-link">Contact / Share Deck</a>
@@ -74,9 +117,9 @@
                         <span>SHANGHAI</span>
                     </div>
                     <div class="hero-meta-group">
-                        <span>ANGEL INVESTMENT</span>
+                        <span>INDEPENDENT ANGEL INVESTOR</span>
                         <span class="dot">&middot;</span>
-                        <span>CHINA MANUFACTURING BRIDGE</span>
+                        <span>PORTFOLIO VALUE-UP</span>
                     </div>
                 </div>
             </div>
@@ -94,18 +137,18 @@
             <div class="focus-grid fade-in-up">
                 <div class="focus-card">
                     <p class="focus-num">FOCUS 01</p>
-                    <h3>Domestic Angel Investment</h3>
+                    <h3>Early-Stage Angel Investment</h3>
                     <p>
-                        명확한 문제 해결력과 실행력을 갖춘 국내 초기 스타트업 및 실물·산업 기반 기업에 개인 자본을 출자합니다.
-                        단기 차익보다 창업팀과 장기적인 신뢰를 쌓으며 함께 성장하는 파트너십을 지향합니다.
+                        고객의 실제 문제를 해결하는 초기 스타트업 및 실물·기술 기반 기업에 개인 자본을 출자합니다.
+                        빠른 실행력과 건강한 단위 경제학을 갖춘 창업팀과 초기 단계부터 장기적인 신뢰를 쌓아가며 함께 성장합니다.
                     </p>
                 </div>
                 <div class="focus-card">
                     <p class="focus-num">FOCUS 02</p>
-                    <h3>China Manufacturing &amp; Market Bridge</h3>
+                    <h3>China Infrastructure &amp; Value-Up</h3>
                     <p>
-                        중국 현지 제조·부품 소싱이나 시장 진출을 고민하는 팀에게, 직접 지분을 보유한 현지 법인과 축적된 현장 네트워크를 바탕으로
-                        현실적인 타당성 점검과 검증된 현지 파트너 연결을 지원합니다.
+                        단순 자금 출자에 그치지 않습니다. 중국 현지 법인 지분과 상하이 기반의 실무 네트워크를 보유한 투자자로서,
+                        포트폴리오사의 생산·공급망 검토부터 중국 현지 확장과 사업 고도화까지 검증된 인프라를 실질적 자산으로 연결합니다.
                     </p>
                 </div>
             </div>
@@ -120,54 +163,94 @@
                 <h2>Equity Holdings</h2>
             </div>
 
-            <div class="portfolio-summary fade-in-up">
-                <p class="portfolio-summary-tag">Manufacturing Equity Base</p>
-                <h3>China Manufacturing Equity</h3>
-                <p>
-                    중국 현지 제조 법인의 주요 주주 지분 보유. 금형·사출·조립 및 용접 자동화 등 실물 생산 라인과 품질 통제 프로세스에 직접 접근 가능한 현장 기반을 갖추고 있습니다.
-                </p>
+            <!-- Global / China Holdings -->
+            <div class="portfolio-group fade-in-up">
+                <div class="portfolio-group-title">
+                    <span>Global &middot; China</span>
+                    <span class="portfolio-group-count">2 Holdings</span>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Holding 01: 비공개 확정 -->
+                    <div class="company-card is-static">
+                        <div class="company-card-top">
+                            <div class="company-logo-wrap">
+                                <span class="company-ci-placeholder">CONFIDENTIAL</span>
+                            </div>
+                            <span class="company-badge">China &middot; Equity</span>
+                        </div>
+                        <div class="company-body">
+                            <h4>China Manufacturing Entity 01</h4>
+                            <p>중국 현지 제조 법인 주요 주주 지분 보유. 주주 간 합의에 따라 기업명 및 상세 현황은 비공개로 운영되며, 미팅 시 제한적으로 공유합니다.</p>
+                        </div>
+                        <div class="company-link-row">
+                            <span>Undisclosed Holding</span>
+                            <span>&mdash;</span>
+                        </div>
+                    </div>
+
+                    <!-- Holding 02: 내일 미팅 후 공개 확정 시 아래 주석 블록을 활성화하고 현재 div 카드를 교체하세요
+                    <a href="https://실제홈페이지주소" target="_blank" rel="noopener noreferrer" class="company-card">
+                        <div class="company-card-top">
+                            <div class="company-logo-wrap">
+                                <img src="assets/img/portfolio-02.png" alt="회사명 CI" class="company-ci-img">
+                            </div>
+                            <span class="company-badge">China &middot; Equity</span>
+                        </div>
+                        <div class="company-body">
+                            <h4>실제 회사명 입력</h4>
+                            <p>산업군 및 핵심 사업 한 줄 소개 입력</p>
+                        </div>
+                        <div class="company-link-row">
+                            <span>Visit Official Website</span>
+                            <span>&nearr;</span>
+                        </div>
+                    </a>
+                    -->
+                    <div class="company-card is-static">
+                        <div class="company-card-top">
+                            <div class="company-logo-wrap">
+                                <span class="company-ci-placeholder">CONFIDENTIAL</span>
+                            </div>
+                            <span class="company-badge">China &middot; Equity</span>
+                        </div>
+                        <div class="company-body">
+                            <h4>China Manufacturing Entity 02</h4>
+                            <p>중국 현지 제조·산업 법인 주요 주주 지분 보유. 상세 기업 정보 및 사업 현황은 미팅 시 공유합니다.</p>
+                        </div>
+                        <div class="company-link-row">
+                            <span>Undisclosed Holding</span>
+                            <span>&mdash;</span>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <div class="portfolio-grid fade-in-up">
-                <!-- 회사 1: href에 홈페이지 주소, img에 CI 경로, h4에 회사명 입력 -->
-                <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="company-card">
-                    <div class="company-card-top">
-                        <div class="company-logo-wrap">
-                            <!-- CI 이미지 추가 시 아래 span을 지우고 img 주석을 해제하세요 -->
-                            <!-- <img src="assets/img/portfolio-01.png" alt="Company 01 CI" class="company-ci-img"> -->
-                            <span class="company-ci-placeholder">COMPANY 01 CI</span>
-                        </div>
-                        <span class="company-badge">China · Equity</span>
-                    </div>
-                    <div class="company-body">
-                        <h4>포트폴리오 법인 01 (회사명 입력)</h4>
-                        <p>중국 현지 제조 법인에 대한 간단한 산업군 및 주력 생산 분야 설명이 들어갈 자리입니다.</p>
-                    </div>
-                    <div class="company-link-row">
-                        <span>Visit Official Website</span>
-                        <span>&nearr;</span>
-                    </div>
-                </a>
+            <!-- Domestic / Korea Pipeline -->
+            <div class="portfolio-group fade-in-up">
+                <div class="portfolio-group-title">
+                    <span>Domestic &middot; Korea</span>
+                    <span class="portfolio-group-count">Active Deployment</span>
+                </div>
 
-                <!-- 회사 2: href에 홈페이지 주소, img에 CI 경로, h4에 회사명 입력 -->
-                <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="company-card">
-                    <div class="company-card-top">
-                        <div class="company-logo-wrap">
-                            <!-- CI 이미지 추가 시 아래 span을 지우고 img 주석을 해제하세요 -->
-                            <!-- <img src="assets/img/portfolio-02.png" alt="Company 02 CI" class="company-ci-img"> -->
-                            <span class="company-ci-placeholder">COMPANY 02 CI</span>
+                <div class="portfolio-grid">
+                    <a href="#contact" class="company-card">
+                        <div class="company-card-top">
+                            <div class="company-logo-wrap">
+                                <span class="company-ci-placeholder">SEED &middot; PRE-A</span>
+                            </div>
+                            <span class="company-badge">Korea &middot; Active</span>
                         </div>
-                        <span class="company-badge">China · Equity</span>
-                    </div>
-                    <div class="company-body">
-                        <h4>포트폴리오 법인 02 (회사명 입력)</h4>
-                        <p>중국 현지 제조·산업 법인에 대한 간단한 사업 영역 및 역량 설명이 들어갈 자리입니다.</p>
-                    </div>
-                    <div class="company-link-row">
-                        <span>Visit Official Website</span>
-                        <span>&nearr;</span>
-                    </div>
-                </a>
+                        <div class="company-body">
+                            <h4>Domestic Early-Stage Pipeline</h4>
+                            <p>국내 초기 스타트업 및 실물·기술 기반 기업을 대상으로 개인 엔젤 투자 검토 및 집행을 진행하고 있습니다.</p>
+                        </div>
+                        <div class="company-link-row">
+                            <span>Share IR Deck</span>
+                            <span>&nearr;</span>
+                        </div>
+                    </a>
+                </div>
             </div>
         </div>
     </section>
@@ -184,17 +267,17 @@
                 <div class="process-step">
                     <p class="step-num">STEP 01</p>
                     <h3>직접 미팅 &amp; 사업 검토</h3>
-                    <p>중개인 없이 창업자·대표자와 직접 만나 제품, 시장성, 그리고 팀의 실제 실행력을 솔직하게 논의합니다.</p>
+                    <p>중개인 없이 창업자·대표자와 직접 만나 고객의 문제 정의, 제품의 차별성, 그리고 팀의 실제 실행력을 솔직하게 논의합니다.</p>
                 </div>
                 <div class="process-step">
                     <p class="step-num">STEP 02</p>
-                    <h3>엔젤 투자 또는 사전 점검</h3>
-                    <p>방향이 맞는 국내 초기 팀에 개인 자본을 투자하거나, 중국 제조·소싱이 필요한 경우 현실적인 타당성을 먼저 검토합니다.</p>
+                    <h3>현실 검증 &amp; 조건 협의</h3>
+                    <p>비즈니스 모델의 지속 가능성, 단위 경제학, 사업 실행 리스크를 면밀히 점검한 뒤 창업팀과 투자자 모두가 납득할 합리적 조건을 협의합니다.</p>
                 </div>
                 <div class="process-step">
                     <p class="step-num">STEP 03</p>
-                    <h3>투명한 현지 접점 연결</h3>
-                    <p>실제 중국 생산·협력이 필요한 단계에서는 보유한 현지 제조 법인 및 검증된 실무망과 직접 연결하여 시행착오를 줄입니다.</p>
+                    <h3>개인 출자 &amp; 포트폴리오 밸류업</h3>
+                    <p>신주 투자 집행 이후에도 투명한 소통을 바탕으로, 필요 시 중국 현지 인프라와 실무 네트워크를 포트폴리오사의 성장에 직접 연결합니다.</p>
                 </div>
             </div>
 
@@ -202,17 +285,17 @@
                 <div class="filter-box positive">
                     <h4>Good Fit</h4>
                     <ul>
-                        <li>실물 제품·기술·산업 현장의 문제를 구체적으로 풀고 있는 초기 창업팀</li>
-                        <li>투자 이후에도 투명한 소통과 실행으로 신뢰를 쌓아갈 대표자</li>
-                        <li>중국 생산·공급망 검토 시 검증된 현지 접점과 현실적인 조언이 필요한 기업</li>
+                        <li>실물 제품·제조·기술·산업 현장의 문제를 구체적으로 풀고 있는 초기 창업팀</li>
+                        <li>단순 자금을 넘어 생산·공급망·중국 현지 확장 관점의 실질적 시너지를 함께 만들 팀</li>
+                        <li>단위 경제학을 투명하게 공유하고, 투자 이후 솔직한 소통과 빠른 실행으로 신뢰를 쌓아갈 대표자</li>
                     </ul>
                 </div>
                 <div class="filter-box negative">
                     <h4>Not a Fit</h4>
                     <ul>
-                        <li>구체적인 스펙이나 준비 없이 단순 최저가 견적만 비교하려는 요청</li>
-                        <li>단발성 수수료 중개나 불투명한 비공식 거래 제안</li>
-                        <li>지식재산권 분쟁 소지가 있거나 비윤리적인 모방 생산 의뢰</li>
+                        <li>엔젤 투자 검토와 무관한 단발성 중국 소싱·단순 무역 중개·최저가 견적 의뢰</li>
+                        <li>구주 매입 강요나 불투명한 지분·특수관계인 거래 구조를 전제로 한 제안</li>
+                        <li>핵심 역량을 외부에 전면 의존하거나 기본적인 원가·수익 구조 설명이 불가한 경우</li>
                     </ul>
                 </div>
             </div>
@@ -249,15 +332,15 @@
                         <label for="track">Inquiry Type</label>
                         <select id="track" name="track" required>
                             <option value="Angel Investment / IR">Angel Investment / IR 제안</option>
-                            <option value="China Manufacturing / Market Bridge">중국 제조·현지 진출 자문 및 연결</option>
-                            <option value="General Inquiry / Meeting">기타 협업 및 미팅 문의</option>
+                            <option value="Co-Investment / Network">공동 투자 및 네트워킹 문의</option>
+                            <option value="General Inquiry / Meeting">기타 일반 문의</option>
                         </select>
                     </div>
 
                     <div class="field">
                         <label for="message">Message &amp; Deck Link (Optional)</label>
                         <textarea id="message" name="message"
-                            placeholder="간단한 소개와 함께 IR Deck 또는 참고 자료 링크(Google Drive, Notion 등)가 있다면 남겨주십시오."
+                            placeholder="간단한 소개와 함께 IR Deck 또는 참고 자료 링크(Google Drive, PDF 등)가 있다면 남겨주십시오."
                             required></textarea>
                     </div>
 
